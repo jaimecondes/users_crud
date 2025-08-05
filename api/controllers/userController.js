@@ -1,5 +1,4 @@
 const User = require('../models/User');
-
 // Create User
 exports.createUser = async (req, res) => {
     try {
@@ -10,7 +9,6 @@ exports.createUser = async (req, res) => {
         res.status(400).json({ message: err.message });
     }
 };
-
 // Get All Users
 exports.getUsers = async (req, res) => {
     try {
@@ -20,7 +18,6 @@ exports.getUsers = async (req, res) => {
         res.status(500).json({ message: err.message });
     }
 };
-
 // Get Single User
 exports.getUserById = async (req, res) => {
     try {
@@ -31,7 +28,6 @@ exports.getUserById = async (req, res) => {
         res.status(500).json({ message: err.message });
     }
 };
-
 // Update User
 exports.updateUser = async (req, res) => {
     try {
